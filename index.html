@@ -199,17 +199,13 @@
     margin-bottom: 20px;
   }
 
-  .app-icon {
+  .app-icon-img {
     width: 64px;
     height: 64px;
     border-radius: 16px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 32px;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
     flex-shrink: 0;
   }
 
@@ -344,9 +340,7 @@
     <div class="app-card" style="--card-accent: #38bdf8;">
       <div>
         <div class="card-header">
-          <div class="app-icon" style="background: linear-gradient(135deg, rgba(56,189,248,0.2), rgba(14,165,233,0.05));">
-            🎧
-          </div>
+          <img src="/aura/icon.png" alt="AuraSound App Icon" class="app-icon-img">
           <div class="app-title-group">
             <h3>AuraSound</h3>
             <div class="app-tagline">사운드 웰니스 & 앰비언트 노이즈</div>
@@ -374,9 +368,7 @@
     <div class="app-card" style="--card-accent: #34d399;">
       <div>
         <div class="card-header">
-          <div class="app-icon" style="background: linear-gradient(135deg, rgba(52,211,153,0.2), rgba(16,185,129,0.05));">
-            🎾
-          </div>
+          <img src="/tennisweather/icon.png" alt="Tennis Weather App Icon" class="app-icon-img">
           <div class="app-title-group">
             <h3>Tennis Weather</h3>
             <div class="app-tagline">테니스 전용 날씨 & 코트 예보</div>
