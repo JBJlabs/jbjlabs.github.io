@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aura 개인정보 처리방침</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --surface:#ffffff; --ink:#161a1f; --muted:#5b636e; --line:#e6e9ee;
+    --mint:#1f9e8f; --mint-soft:#e6f6f3; --accent:#0f1622;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#060909; --surface:#0d1319; --ink:#eef2f4; --muted:#9aa3ad; --line:#1c2530;
+      --mint:#46d6c6; --mint-soft:#0f2320; --accent:#46d6c6;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",Segoe UI,Roboto,sans-serif;
+    line-height:1.7; word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:56px 22px 96px}
+  .brand{font-size:13px; letter-spacing:.42em; font-weight:300; color:var(--mint); text-transform:uppercase}
+  h1{font-size:30px; line-height:1.25; margin:.5rem 0 .25rem; letter-spacing:-.01em; text-wrap:balance}
+  .eff{color:var(--muted); font-size:13.5px; margin-bottom:28px}
+  .summary{
+    background:var(--mint-soft); border:1px solid var(--line); border-radius:16px;
+    padding:18px 20px; margin:0 0 34px;
+  }
+  .summary ul{margin:0; padding-left:1.1em}
+  .summary li{margin:.28em 0}
+  .summary strong{color:var(--mint)}
+  h2{font-size:18px; margin:38px 0 10px; letter-spacing:-.01em}
+  h2 .n{color:var(--mint); font-variant-numeric:tabular-nums; margin-right:.5em; font-weight:700}
+  p{margin:.5em 0; color:var(--ink)}
+  .muted{color:var(--muted)}
+  table{width:100%; border-collapse:collapse; margin:12px 0; font-size:14.5px; display:block; overflow-x:auto}
+  th,td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{color:var(--muted); font-weight:600; white-space:nowrap}
+  .card{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:4px 18px; margin:10px 0}
+  a{color:var(--mint); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .note{font-size:13px; color:var(--muted); border-top:1px solid var(--line); margin-top:44px; padding-top:20px}
+  code{background:var(--mint-soft); padding:.1em .4em; border-radius:6px; font-size:.9em}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="brand">Aura</div>
+  <h1>개인정보 처리방침</h1>
+  <div class="eff">시행일 · 2026년 8월 1일</div>
+
+  <div class="summary">
+    <ul>
+      <li>사용 기록은 <strong>당신의 기기에만</strong>, 개인화 프로필은 <strong>기기와 당신의 개인 iCloud</strong>(백업)에만 저장됩니다.</li>
+      <li>앱 개선을 위한 <strong>익명 사용 통계</strong>만 전송되며, 이름·이메일·광고 식별자는 <strong>포함되지 않습니다.</strong></li>
+      <li>광고가 표시되지만 <strong>비개인화 광고</strong>만 사용하며, <strong>광고 식별자(IDFA)를 수집하지 않습니다.</strong></li>
+      <li>로그인·회원가입이 <strong>없고</strong>, 다른 앱·웹사이트에 걸쳐 <strong>추적하지 않습니다.</strong></li>
+      <li>앱을 <strong>삭제하면 기기에 저장된 기록·프로필이 함께 제거</strong>됩니다.</li>
+    </ul>
+  </div>
+
+  <p>본 방침은 Aura(이하 “앱”)가 이용자의 정보를 어떻게 다루는지 설명합니다. 사운드 개인화는 전부 기기 안에서 이루어지고, 로그인·회원가입은 없습니다.</p>
+
+  <h2><span class="n">1</span>수집·이용하는 정보</h2>
+  <div class="card">
+  <table>
+    <tr><th>항목</th><th>내용</th><th>목적 · 저장</th></tr>
+    <tr><td>사용 기록</td><td>재생/정지, 모드, 좋아요·별로, 세션 길이 등</td><td>사운드 개인화 · <b>기기에만 저장</b></td></tr>
+    <tr><td>위치</td><td>대략적인 위치<br>(<b>소수점 2자리로 반올림 ≈ 1km</b>, 정밀 좌표 아님)</td><td>날씨 조회 시에만 <b>WeatherAPI.com</b>으로 전송 · <b>저장하지 않음</b></td></tr>
+    <tr><td>마이크</td><td>주변 소음 <b>수준(RMS)만</b> 측정</td><td>마스킹 강도 조절 · 동의 시에만 · <b>오디오 저장·전송 안 함</b></td></tr>
+    <tr><td>iCloud</td><td>개인화 프로필(설정값)</td><td>기기 간 백업 · 이용자의 iCloud 계정 내(Apple 처리)</td></tr>
+    <tr><td>사용 통계</td><td>기기 종류·OS, 기능 사용 흐름, 익명 식별자<br>(이름·이메일·광고 식별자 <b>제외</b>)</td><td>앱 개선 · <b>Firebase Analytics</b>로 전송</td></tr>
+    <tr><td>의견</td><td><b>직접 입력한 내용</b> + 앱 버전·OS·기기 종류·로케일</td><td>문의 대응 · <b>Slack</b>으로 전달 · <b>보낼 때만</b></td></tr>
+    <tr><td>설치 알림</td><td>첫 실행 시각, 앱 버전·OS·기기 종류·로케일</td><td>설치 현황 파악 · <b>Slack</b>으로 <b>설치당 1회</b></td></tr>
+    <tr><td>광고</td><td>기기 종류·OS·대략적 지역 등 <b>비개인화 광고</b> 게재에 필요한 정보<br>(광고 식별자(IDFA) <b>제외</b>)</td><td>광고 게재 · <b>Google AdMob</b>으로 전송</td></tr>
+  </table>
+  </div>
+  <p class="muted">위치·마이크는 이용자가 기능을 켜고 시스템 권한을 허용한 경우에만 사용되며, 언제든 기기 설정에서 해제할 수 있습니다.</p>
+
+  <h2><span class="n">2</span>외부로 전송되는 정보</h2>
+  <p>이용자 정보를 판매하거나 마케팅 목적으로 제공하지 않습니다. <b>사용 기록과 개인화 프로필은 기기 밖으로 나가지 않습니다.</b> 날씨는 <a href="https://www.weatherapi.com/privacy.aspx" target="_blank" rel="noopener">WeatherAPI.com</a>에 약 1km로 반올림한 위치만 보내 조회하고, 프로필 백업은 이용자 본인의 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">iCloud</a>에서 Apple이 처리합니다.</p>
+  <p><b>국외 이전</b> — 아래 정보가 해외로 이전됩니다. 통계와 설치 알림에는 개인을 식별하는 정보가 없습니다. 의견은 직접 보내실 때만 전송되며, 본문에 적으신 내용은 그대로 전달됩니다.</p>
+  <div class="card">
+  <table>
+    <tr><th>이전받는 자</th><th>국가</th><th>항목 · 목적</th><th>보유 기간</th></tr>
+    <tr><td>Google LLC<br>(Firebase Analytics)</td><td>미국 등</td><td>사용 통계(기기 종류·OS, 기능 사용 흐름, 익명 식별자) · <b>앱 개선</b></td><td>Google Analytics 보관 설정에 따름</td></tr>
+    <tr><td>Slack Technologies<br>(Salesforce)</td><td>미국</td><td>의견 내용, 설치 알림, 앱 버전·OS·기기 종류·로케일 · <b>문의 대응·설치 현황</b></td><td>삭제 시까지</td></tr>
+    <tr><td>Google LLC<br>(AdMob)</td><td>미국 등</td><td>기기 종류·OS·대략적 지역 등(광고 식별자 제외) · <b>비개인화 광고 게재</b></td><td>Google 정책에 따름</td></tr>
+  </table>
+  </div>
+  <p class="muted">각 사의 처리에는 <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase</a>·<a href="https://slack.com/trust/privacy/privacy-policy" target="_blank" rel="noopener">Slack</a> 정책이 적용됩니다.</p>
+
+  <h2><span class="n">3</span>보관 및 파기</h2>
+  <p>사용 기록·프로필은 이용자 기기(및 iCloud 백업)에 보관됩니다. <b>앱을 삭제하면 기기에 저장된 사용 기록과 개인화 프로필이 함께 제거</b>됩니다. 개인화 프로필은 이용자 본인의 iCloud에도 백업되므로, 같은 iCloud 계정을 여러 기기에서 쓰는 경우 다른 기기에 남아 있는 프로필이 다시 동기화될 수 있습니다. 완전한 삭제를 원하시면 각 기기에서 앱을 삭제해 주세요.</p>
+
+  <h2><span class="n">4</span>이용자의 권리</h2>
+  <p>사용 기록과 개인화 프로필은 이용자 기기에만 있고 저희가 따로 보관하지 않으므로, <b>앱을 삭제하시면 언제든 전부 파기</b>됩니다. 사용 통계는 개인을 식별하지 않아 특정 이용자와 연결해 조회·삭제할 수 없습니다.</p>
+  <p>보내주신 <b>의견</b>의 삭제를 원하시면 보낸 시점과 대략적인 내용을 <a href="mailto:wogus3602@gmail.com">wogus3602@gmail.com</a>으로 알려주시면 지체 없이 삭제해 드립니다.</p>
+
+  <h2><span class="n">5</span>추적 및 광고</h2>
+  <p>앱 운영을 위해 <b>Google AdMob</b> 광고를 게재합니다. 다만 <b>비개인화 광고(Non-Personalized Ads)만</b> 사용하므로, 이용자의 관심사·행동 이력에 기반해 광고를 고르지 않고 <b>광고 식별자(IDFA)를 수집하지 않으며</b>, 다른 앱·웹사이트에 걸쳐 <b>추적하지 않습니다</b>(ATT 대상 아님 — 추적 동의 팝업이 뜨지 않는 이유입니다). 광고 게재에는 기기 종류·OS·대략적인 지역 등 개인을 식별하지 않는 정보만 쓰입니다.</p>
+  <p class="muted">광고는 설정 화면과 통계 화면 하단, 그리고 세션을 마치고 평가에 답한 뒤에만 표시됩니다. <b>재생 화면에는 광고를 두지 않으며</b>, 전면 광고는 소리가 재생 중일 때는 표시되지 않습니다(설정·통계 화면을 열면 그 화면 하단의 배너는 재생 중에도 보일 수 있습니다). AdMob의 처리에는 <a href="https://business.safety.google/privacy/" target="_blank" rel="noopener">Google 개인정보처리방침</a>이 적용됩니다.</p>
+
+  <h2><span class="n">6</span>개인정보 처리의 위탁</h2>
+  <p>원활한 서비스 제공을 위해 아래와 같이 처리를 위탁하고 있습니다. 위탁 계약 시 개인정보가 안전하게 관리되도록 필요한 사항을 규정하고 있습니다.</p>
+  <div class="card">
+  <table>
+    <tr><th>수탁자</th><th>위탁 업무</th><th>비고</th></tr>
+    <tr><td>Google LLC<br>(Firebase Cloud Functions)</td><td>의견·설치 알림 전달 중계</td><td>서울 리전에서 처리 · 저장하지 않고 전달만 함</td></tr>
+    <tr><td>Google LLC<br>(Firebase Analytics · AdMob)</td><td>익명 사용 통계 처리 · 비개인화 광고 게재</td><td>국외 이전(위 2항 참고)</td></tr>
+  </table>
+  </div>
+
+  <h2><span class="n">7</span>안전성 확보조치</h2>
+  <p>다음과 같은 조치를 하고 있습니다.</p>
+  <ul>
+    <li><b>수집 최소화</b> — 계정·로그인이 없어 이름·이메일·전화번호를 애초에 받지 않습니다. 위치는 약 1km로 반올림해 보내고 저장하지 않으며, 마이크는 소음 수준만 계산하고 오디오는 즉시 버립니다.</li>
+    <li><b>기기 내 보관</b> — 사용 기록과 개인화 프로필은 서버로 보내지 않고 이용자 기기(및 본인 iCloud)에만 둡니다.</li>
+    <li><b>전송 구간 암호화</b> — 외부로 나가는 모든 통신은 HTTPS(TLS)로 암호화합니다.</li>
+    <li><b>접근 통제</b> — 전달받은 의견은 개발자 본인만 접근할 수 있는 채널에서 확인합니다.</li>
+  </ul>
+
+  <h2><span class="n">8</span>권익침해 구제방법</h2>
+  <p>개인정보 침해로 인한 상담·피해 구제가 필요하시면 아래 기관에 문의하실 수 있습니다.</p>
+  <div class="card">
+  <table>
+    <tr><th>기관</th><th>전화</th><th>홈페이지</th></tr>
+    <tr><td>개인정보분쟁조정위원회</td><td>1833-6972</td><td><a href="https://www.kopico.go.kr" target="_blank" rel="noopener">kopico.go.kr</a></td></tr>
+    <tr><td>개인정보침해신고센터</td><td>118</td><td><a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener">privacy.kisa.or.kr</a></td></tr>
+    <tr><td>대검찰청 사이버수사과</td><td>1301</td><td><a href="https://www.spo.go.kr" target="_blank" rel="noopener">spo.go.kr</a></td></tr>
+    <tr><td>경찰청 사이버수사국</td><td>182</td><td><a href="https://ecrm.police.go.kr" target="_blank" rel="noopener">ecrm.police.go.kr</a></td></tr>
+  </table>
+  </div>
+
+  <h2><span class="n">9</span>아동의 개인정보</h2>
+  <p>앱은 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동으로부터 고의로 개인정보를 수집하지 않습니다.</p>
+
+  <h2><span class="n">10</span>의료기기가 아님</h2>
+  <p>Aura는 웰니스 목적의 사운드 서비스이며 <b>의료기기가 아닙니다.</b> 질병의 진단·치료·예방을 목적으로 하지 않으며, 집중·수면 등의 효과는 개인에 따라 다를 수 있습니다.</p>
+
+  <h2><span class="n">11</span>방침 변경 및 문의</h2>
+  <p>본 방침이 변경되면 본 페이지의 시행일을 갱신하여 고지합니다. 문의: <a href="mailto:wogus3602@gmail.com">wogus3602@gmail.com</a></p>
+  <p><b>개인정보 보호책임자</b> — 성명: 박재현 · 직책: 개발자(1인 운영) · 연락처: <a href="mailto:wogus3602@gmail.com">wogus3602@gmail.com</a></p>
+
+  <div class="note">
+    © 2026 Aura. 본 문서는 이용자 이해를 돕기 위한 것이며, 관련 법령이 우선합니다.
+  </div>
+</main>
+</body>
+</html>
