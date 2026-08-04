@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aura Privacy Policy</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --surface:#ffffff; --ink:#161a1f; --muted:#5b636e; --line:#e6e9ee;
+    --mint:#1f9e8f; --mint-soft:#e6f6f3; --accent:#0f1622;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#060909; --surface:#0d1319; --ink:#eef2f4; --muted:#9aa3ad; --line:#1c2530;
+      --mint:#46d6c6; --mint-soft:#0f2320; --accent:#46d6c6;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",Segoe UI,Roboto,sans-serif;
+    line-height:1.7; word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:56px 22px 96px}
+  .brand{font-size:13px; letter-spacing:.42em; font-weight:300; color:var(--mint); text-transform:uppercase}
+  h1{font-size:30px; line-height:1.25; margin:.5rem 0 .25rem; letter-spacing:-.01em; text-wrap:balance}
+  .eff{color:var(--muted); font-size:13.5px; margin-bottom:28px}
+  .summary{
+    background:var(--mint-soft); border:1px solid var(--line); border-radius:16px;
+    padding:18px 20px; margin:0 0 34px;
+  }
+  .summary ul{margin:0; padding-left:1.1em}
+  .summary li{margin:.28em 0}
+  .summary strong{color:var(--mint)}
+  h2{font-size:18px; margin:38px 0 10px; letter-spacing:-.01em}
+  h2 .n{color:var(--mint); font-variant-numeric:tabular-nums; margin-right:.5em; font-weight:700}
+  p{margin:.5em 0; color:var(--ink)}
+  .muted{color:var(--muted)}
+  table{width:100%; border-collapse:collapse; margin:12px 0; font-size:14.5px; display:block; overflow-x:auto}
+  th,td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{color:var(--muted); font-weight:600; white-space:nowrap}
+  .card{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:4px 18px; margin:10px 0}
+  a{color:var(--mint); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .note{font-size:13px; color:var(--muted); border-top:1px solid var(--line); margin-top:44px; padding-top:20px}
+  code{background:var(--mint-soft); padding:.1em .4em; border-radius:6px; font-size:.9em}
+</style>
+  <link rel="alternate" hreflang="ko" href="https://jbjlabs.github.io/aura/privacy.html">
+</head>
+<body>
+<main class="wrap">
+  <div class="brand">Aura</div>
+  <h1>Privacy Policy</h1>
+  <div class="eff">Effective · August 1, 2026</div>
+
+  <div class="summary">
+    <ul>
+      <li>Your listening history stays <strong>on your device only</strong>; your personalization profile stays on your device and in <strong>your own iCloud</strong> (backup).</li>
+      <li>Only <strong>anonymous usage statistics</strong> are sent to improve the app — <strong>never</strong> your name, email, or an advertising identifier.</li>
+      <li>Ads are shown, but they are <strong>non-personalized only</strong>, and <strong>no advertising identifier (IDFA) is collected.</strong></li>
+      <li>There is <strong>no sign-up and no login</strong>, and we <strong>do not track you</strong> across other apps or websites.</li>
+      <li><strong>Deleting the app removes the history and profile stored on your device.</strong></li>
+    </ul>
+  </div>
+
+  <p>This policy explains how Aura (the “app”) handles your information. All sound personalization happens on your device, and there is no sign-up or login.</p>
+
+  <h2><span class="n">1</span>Information we collect and use</h2>
+  <div class="card">
+  <table>
+    <tr><th>Item</th><th>What it is</th><th>Purpose · Storage</th></tr>
+    <tr><td>Usage history</td><td>Play/stop, mode, ratings, session length, and similar</td><td>Sound personalization · <b>stored on your device only</b></td></tr>
+    <tr><td>Location</td><td>Approximate location<br>(<b>rounded to 2 decimal places ≈ 1 km</b>, not precise coordinates)</td><td>Sent to <b>WeatherAPI.com</b> only when fetching weather · <b>not stored</b></td></tr>
+    <tr><td>Microphone</td><td><b>Loudness (RMS) only</b> of the surrounding noise</td><td>Adjusting masking level · only with your consent · <b>audio is never stored or sent</b></td></tr>
+    <tr><td>Usage statistics</td><td>Device type, OS, feature-usage flow, an anonymous identifier</td><td>Improving the app · sent to Firebase Analytics</td></tr>
+    <tr><td>Feedback</td><td>What you type, plus app version, OS, device type, locale</td><td>Responding to you · relayed to Slack · only when you send it</td></tr>
+    <tr><td>Install ping</td><td>First-launch time, app version, OS, device type, locale</td><td>Understanding installs · relayed to Slack, once per install</td></tr>
+    <tr><td>Ads</td><td>Device type, OS, approximate region and similar, as needed to serve non-personalized ads (<b>excluding the advertising identifier</b>)</td><td>Serving ads · sent to Google AdMob</td></tr>
+  </table>
+  </div>
+  <p>There is no account and no login, so we never receive your name, email address, or phone number.</p>
+
+  <h2><span class="n">2</span>Information sent outside the app</h2>
+  <p>We do not sell your information and do not share it for marketing. Your usage history and personalization profile never leave your device. Weather is fetched by sending only a location rounded to about 1 km to WeatherAPI.com, and profile backup is handled by Apple in <b>your own iCloud</b>.</p>
+  <p><b>International transfer</b> — the information below is transferred outside your country. Statistics and install pings contain nothing that identifies you personally. Feedback is sent only when you choose to send it, and what you type is relayed as written.</p>
+  <div class="card">
+  <table>
+    <tr><th>Recipient</th><th>Country</th><th>Items · Purpose</th><th>Retention</th></tr>
+    <tr><td>Google LLC (Firebase Analytics)</td><td>United States and others</td><td>Usage statistics (device type, OS, feature-usage flow, anonymous identifier) · improving the app</td><td>Per Google Analytics retention settings</td></tr>
+    <tr><td>Slack Technologies (Salesforce)</td><td>United States</td><td>Feedback content, install pings, app version, OS, device type, locale · responding to you, understanding installs</td><td>Until deleted</td></tr>
+    <tr><td>Google LLC (AdMob)</td><td>United States and others</td><td>Device type, OS, approximate region and similar (advertising identifier excluded) · serving non-personalized ads</td><td>Per Google policy</td></tr>
+  </table>
+  </div>
+  <p>Each company's own policies apply to its processing — see the <a href="https://firebase.google.com/support/privacy">Firebase</a> and <a href="https://slack.com/trust/privacy/privacy-policy">Slack</a> policies.</p>
+
+  <h2><span class="n">3</span>Retention and deletion</h2>
+  <p>Usage history and your profile are kept on your device (and in your iCloud backup). <b>Deleting the app removes the usage history and personalization profile stored on your device.</b> Because the personalization profile is also backed up to your own iCloud, a profile left on another device using the same iCloud account may sync back. To delete everything, please delete the app on each device.</p>
+
+  <h2><span class="n">4</span>Your rights</h2>
+  <p>Your usage history and personalization profile live only on your device and are not kept by us, so <b>deleting the app destroys all of it</b> at any time. Usage statistics do not identify individuals, so they cannot be looked up or deleted for a specific person.</p>
+  <p>If you would like <b>feedback you sent</b> deleted, tell us roughly when you sent it and what it said at <a href="mailto:wogus3602@gmail.com">wogus3602@gmail.com</a> and we will delete it without delay.</p>
+
+  <h2><span class="n">5</span>Tracking and ads</h2>
+  <p>We show Google AdMob ads to keep the app running. However, we use <b>non-personalized ads only</b>, so ads are not chosen from your interests or browsing history, <b>no advertising identifier (IDFA) is collected</b>, and <b>you are not tracked</b> across other apps or websites (which is why no App Tracking Transparency prompt appears — the app is not subject to it). Serving ads uses only information that does not identify you, such as device type, OS, and approximate region.</p>
+  <p>Ads appear at the bottom of the Settings and Stats screens, and after you answer the rating that follows a session. <b>There are no ads on the playback screen</b>, and full-screen ads are never shown while sound is playing (if you open Settings or Stats, the banner at the bottom of that screen may still be visible during playback). Google's <a href="https://policies.google.com/privacy">privacy policy</a> applies to AdMob's processing.</p>
+
+  <h2><span class="n">6</span>Processors</h2>
+  <p>We entrust the following processing so the service can run. Our agreements require that personal information be handled securely.</p>
+  <div class="card">
+  <table>
+    <tr><th>Processor</th><th>Work entrusted</th><th>Note</th></tr>
+    <tr><td>Google LLC (Firebase Cloud Functions)</td><td>Relaying feedback and install pings</td><td>Processed in the Seoul region · relayed without being stored</td></tr>
+    <tr><td>Google LLC (Firebase Analytics · AdMob)</td><td>Processing anonymous usage statistics · serving non-personalized ads</td><td>International transfer (see section 2)</td></tr>
+  </table>
+  </div>
+
+  <h2><span class="n">7</span>Security measures</h2>
+  <ul>
+    <li><b>Collect as little as possible</b> — there is no account or login, so we never receive a name, email, or phone number to begin with. Location is rounded to about 1 km before being sent and is not stored, and the microphone only computes a loudness level while the audio itself is discarded immediately.</li>
+    <li><b>Kept on the device</b> — usage history and the personalization profile are not sent to any server; they stay on your device (and in your own iCloud).</li>
+    <li><b>Encrypted in transit</b> — all outbound communication is encrypted with HTTPS (TLS).</li>
+    <li><b>Access control</b> — feedback we receive is read in a channel only the developer can access.</li>
+  </ul>
+
+  <h2><span class="n">8</span>How to seek redress</h2>
+  <p>If you need advice or redress regarding personal information, you may contact the developer at <a href="mailto:wogus3602@gmail.com">wogus3602@gmail.com</a>.</p>
+  <p>The app is operated from the Republic of Korea. Residents of Korea may also contact the following bodies.</p>
+  <div class="card">
+  <table>
+    <tr><th>Body</th><th>Phone</th><th>Website</th></tr>
+    <tr><td>Personal Information Dispute Mediation Committee</td><td>1833-6972</td><td>kopico.go.kr</td></tr>
+    <tr><td>Privacy Infringement Report Center</td><td>118</td><td>privacy.kisa.or.kr</td></tr>
+    <tr><td>Supreme Prosecutors' Office, Cybercrime Investigation</td><td>1301</td><td>spo.go.kr</td></tr>
+    <tr><td>National Police Agency, Cyber Bureau</td><td>182</td><td>ecrm.police.go.kr</td></tr>
+  </table>
+  </div>
+
+  <h2><span class="n">9</span>Children's information</h2>
+  <p>The app is not directed primarily at children under 14, and we do not knowingly collect personal information from children.</p>
+
+  <h2><span class="n">10</span>Not a medical device</h2>
+  <p>Aura is a wellness sound service and is not a medical device. It is not intended to diagnose, treat, or prevent any disease, and effects on focus, sleep, and the like vary from person to person.</p>
+
+  <h2><span class="n">11</span>Changes and contact</h2>
+  <p>If this policy changes, we will update the effective date on this page. Contact: <a href="mailto:wogus3602@gmail.com">wogus3602@gmail.com</a></p>
+  <p><b>Privacy Officer</b> — Name: Jaehyun Park · Role: Developer (sole operator) · Contact: <a href="mailto:wogus3602@gmail.com">wogus3602@gmail.com</a></p>
+  <p>This policy is also available in <a href="https://jbjlabs.github.io/aura/privacy.html">한국어</a>.</p>
+
+  <div class="note">
+    © 2026 Aura. This document is provided to help you understand our practices; applicable law prevails.
+  </div>
+</main>
+</body>
+</html>
